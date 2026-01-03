@@ -1,3 +1,8 @@
+# Create your Own .env file for the keys required. The format of the file is given below -
+'''
+GROQ_API_KEY="" # Fill you Groq API Key here
+'''
+
 import os
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 from dotenv import load_dotenv
@@ -55,7 +60,8 @@ while True:
 # Lets Run The Code - 
 
 # My name is Anirban, and I’m learning AI
-# Lets Ask frim this info?
+# Lets Ask from this info?
 # What am I learning?
 # Do you remember my name?
+
 # Summarize our conversation so far.
